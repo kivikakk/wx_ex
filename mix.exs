@@ -32,7 +32,8 @@ defmodule WxEx.MixProject do
       {:dialyxir, "> 0.0.0", optional: true, only: :dev, runtime: false},
       {:ex_doc, "> 0.0.0", optional: true, only: :dev, runtime: false},
       {:styler, "> 0.0.0", optional: true, only: [:dev, :test], runtime: false},
-      {:wx_ex_compiler, "0.4.2", runtime: false}
+      # {:wx_ex_compiler, "0.4.2", runtime: false}
+      {:wx_ex_compiler, git: "https://github.com/kivikakk/wx_ex_compiler", branch: "push-mmrwnolovyvz", runtime: false}
     ]
   end
 
